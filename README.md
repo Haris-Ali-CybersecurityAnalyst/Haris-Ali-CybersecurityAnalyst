@@ -1,117 +1,60 @@
-# Hello, I'm Haris Ali 👋
-### Cybersecurity Analyst | SOC Operations | Building Sentinel Mind AI
+![Haris Ali, cybersecurity analyst: security operations, Linux and cloud security](assets/banner.png)
 
-<a href="https://www.linkedin.com/in/harisali-infosec/">
-<img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/Cybersecurity1218">
-<img src="https://img.shields.io/badge/-GitHub-181717?&style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+**Open to remote SOC analyst and Linux administrator roles** · Islamabad, Pakistan
 
----
+[LinkedIn](https://www.linkedin.com/in/harisali-infosec) · [Portfolio](https://haris-ali-cyber-analyst.netlify.app) · [Email](mailto:harisalikhan1218@gmail.com)
 
-## 👨‍💻 About Me
+## About me
 
-Cybersecurity Analyst (CompTIA Security+) with **3+ years of hands-on experience** in:
+I'm a Security+ certified analyst with nearly three years of experience in IT and security. As an IT Technician & Security Analyst, I monitored security events in Splunk and Microsoft Sentinel, ran vulnerability assessments, and looked after Windows and Linux servers and Active Directory.
 
-- Security Operations Center (SOC) monitoring
-- SIEM Monitoring & Alert Triage
-- Incident Response & Threat Investigation
-- Vulnerability Management
-- Active Directory & Identity Security
+I also build labs that I test, break and measure, and I'm developing SentinelMind AI, a security operations platform.
 
-Outside my day-to-day work, I'm building **Sentinel Mind AI** — an AI-powered SOC platform for endpoint telemetry, incident correlation, and automated investigation workflows.
+## Featured labs
 
----
+| Lab | What I built | Result |
+|---|---|---|
+| [**Cloud SOC**](https://github.com/Haris-Ali-CybersecurityAnalyst/lab-01-enterprise-cloud-soc) | Microsoft Sentinel detection for commands run inside Azure VMs, with an automated first response | 6 test incidents raised, and the cause of the duplicate alerts found |
+| [**High-availability Linux**](https://github.com/Haris-Ali-CybersecurityAnalyst/lab-07-high-availability-linux) | HAProxy and two Nginx servers, managed with Ansible | 303 of 303 requests answered during a live upgrade |
+| [**Cloud security posture**](https://github.com/Haris-Ali-CybersecurityAnalyst/lab-05-cloud-security-posture) | Python scanner with 14 Azure security controls | Pass rate raised from 37% to 97% on my own controls |
+| [**Linux fleet security**](https://github.com/Haris-Ali-CybersecurityAnalyst/lab-06-linux-fleet-management) | Hardened Ubuntu servers with access control, auditing and drift repair | 16 of 16 access tests passed |
+| [**AI runtime security**](https://github.com/Haris-Ali-CybersecurityAnalyst/lab-03-ai-runtime-security) | Prompt screening and default-deny control of AI tools | 3 of 4 attacks detected, 8 of 8 policy tests passed |
 
-## 🛠️ Skills
+Each of these labs includes its evidence, and the problems I ran into. **[See all labs](https://github.com/Haris-Ali-CybersecurityAnalyst/cybersecurity-labs-portfolio)**
 
-| Skill | Where I've Applied It |
-|-------|------------------------|
-| SIEM Monitoring & Alert Triage | SOC Analyst role — Splunk & Microsoft Sentinel |
-| Vulnerability Management | Nessus & OpenVAS assessments |
-| Active Directory & Identity Security | AD administration, access management, GPO |
-| Detection Engineering | Sentinel Mind AI — MITRE ATT&CK-mapped detections |
-| Firewall & Network Hardening | pfSense & Windows Firewall labs |
-| Security Automation | Python & PowerShell |
+## SentinelMind AI
 
----
+A security operations platform that I'm building on my own. [Selected code](https://github.com/Haris-Ali-CybersecurityAnalyst/SentinelMind-AI)
 
-## ⚙️ Technologies & Tools
+- **Collect:** a lightweight Python agent for Windows gathers endpoint inventory, heartbeats and telemetry.
+- **Detect:** rules for key Windows events are mapped to MITRE ATT&CK, and related alerts are correlated.
+- **Investigate:** enrichment and AI-written incident summaries help an analyst review faster.
+- **Protect:** separate workspaces, MFA, role-based access and API key management, on FastAPI and PostgreSQL.
 
-### SIEM & Monitoring
-<p>
-<img src="https://img.shields.io/badge/-Microsoft%20Sentinel-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
-<img src="https://img.shields.io/badge/-Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white"/>
-<img src="https://img.shields.io/badge/-ELK%20Stack-005571?style=for-the-badge"/>
-</p>
+## Tools
 
-### Vulnerability & Network Security
-<p>
-<img src="https://img.shields.io/badge/-Nessus-00C176?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/-OpenVAS-00A651?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/-Nmap-214478?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/-pfSense-212121?style=for-the-badge"/>
-</p>
+| Area | Tools |
+|---|---|
+| Monitoring and detection | Microsoft Sentinel, KQL, Splunk, ELK Stack, Wazuh, MITRE ATT&CK |
+| Vulnerability and network | Nessus, OpenVAS, Nmap, Wireshark, pfSense, Windows Firewall |
+| Systems and identity | Windows Server, Active Directory, Group Policy, Ubuntu, Entra ID |
+| Cloud and infrastructure | Azure, Key Vault, Private Link, Ansible, HAProxy, Nginx |
+| Code | Python, PowerShell, Bash |
 
-### Identity & Systems
-<p>
-<img src="https://img.shields.io/badge/-Active%20Directory-0078D4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/-Windows%20Server-0078D7?style=for-the-badge&logo=windows&logoColor=white"/>
-</p>
+## SOC references
 
-### Programming & Automation
-<p>
-<img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/-PowerShell-5391FE?style=for-the-badge"/>
-</p>
+- **Detection:** [Splunk queries](https://github.com/Haris-Ali-CybersecurityAnalyst/Splunk-Detection-Queries), [Sentinel KQL hunting queries](https://github.com/Haris-Ali-CybersecurityAnalyst/Sentinel-KQL-Hunting-Queries) and [MITRE ATT&CK mapping](https://github.com/Haris-Ali-CybersecurityAnalyst/MITRE-ATTACK-Detection-Mapping)
+- **Response:** [analyst playbooks](https://github.com/Haris-Ali-CybersecurityAnalyst/SOC-Analyst-Playbooks), [incident response runbook](https://github.com/Haris-Ali-CybersecurityAnalyst/Incident-Response-Runbook) and [automation scripts](https://github.com/Haris-Ali-CybersecurityAnalyst/SOC-Automation-Scripts)
+- **Hardening:** [Active Directory](https://github.com/Haris-Ali-CybersecurityAnalyst/Active-Directory-Hardening-Guide), [firewalls](https://github.com/Haris-Ali-CybersecurityAnalyst/Firewall-Hardening-pfSense-Windows) and [vulnerability management](https://github.com/Haris-Ali-CybersecurityAnalyst/Vulnerability-Management-Framework)
 
----
-
-## 🏆 Certifications
+## Certifications and education
 
 - CompTIA Security+ (SY0-701)
-- ISO/IEC 27001 Information Security Management
 - Fortinet NSE Certified Associate
+- ISO/IEC 27001 Information Security Management
 - Google IT Automation with Python Professional Certificate
+- BSc Computer Science, City University of Science & Information Technology, Pakistan
 
----
+## In the media
 
-## 🚀 Featured Projects — Sentinel Mind AI
-
-### 🧠 Multi-Tenant SOC Platform Architecture
-Workspace isolation, secure authentication, and API key management (FastAPI, PostgreSQL).
-
-### 📡 Windows Endpoint Telemetry Agent
-Lightweight Python agent for endpoint inventory, heartbeat monitoring, and telemetry collection.
-
-### 🔎 Detection & Correlation Engine
-Detection logic for key Windows Event IDs, mapped to MITRE ATT&CK, with alert correlation.
-
-### 🤖 AI Investigation Assistant
-Automated enrichment workflows generating incident summaries for faster analyst review.
-
-### 🔐 Platform Identity & Access Controls
-MFA, role-based access control, and least-privilege permissions across workspaces.
-
----
-
-## 🧪 Labs & Practice
-
-- Network & host-based firewall hardening (pfSense, Windows Firewall)
-- Controlled DoS testing with hping3 to study traffic and defense response
-- Log-analysis automation tool for faster triage
-
----
-
-## 📰 Media
-
-Cited as a cybersecurity subject-matter expert in [*"Lebanon Pager Attack: Could Your Smartphone Become the Next Threat?"*](https://www.newsgd.com/node_99363c4f3b/b3a9cca650.shtml) — GD-Today.
-
----
-
-## 📫 Connect
-
-- 💼 LinkedIn: https://www.linkedin.com/in/harisaliinfosec/
-- 💻 GitHub: https://github.com/Cybersecurity1218
-- 📧 Email: harisalikhan1218@gmail.com
+Cited on device security in [*Lebanon Pager Attack: Could Your Smartphone Become the Next Threat?*](https://www.newsgd.com/node_99363c4f3b/b3a9cca650.shtml), GD-Today.
